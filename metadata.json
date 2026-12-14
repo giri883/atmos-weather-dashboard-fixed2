@@ -1,0 +1,6 @@
+{
+  "name": "Atmos Weather Dashboard",
+  "description": "Responsive weather dashboard powered by the OpenWeatherMap API with current conditions, 5-day forecast, and recent city history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
